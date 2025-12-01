@@ -24,7 +24,7 @@ public class Account {
     }
 
     public void credit(int amount) {
-        balance += amount;
+        balance -= amount;
     }
 
     @Override

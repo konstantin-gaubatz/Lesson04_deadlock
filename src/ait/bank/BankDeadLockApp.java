@@ -27,6 +27,6 @@ public class BankDeadLockApp {
         t2.join();
 
         System.out.println("Balance Dad acc: " + dad.getAccNumber() + " = " + dad.getBalance());
-        System.out.println("Balance Son acc: " + dad.getAccNumber() + " = " + son.getBalance());
+        System.out.println("Balance Son acc: " + son.getAccNumber() + " = " + son.getBalance());
     }
 }
